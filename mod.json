@@ -1,0 +1,34 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "yaku520.pausezoom",
+    "name": "Pause Zoom",
+    "version": "v1.0.0",
+    "developer": "Yaku520",
+    "description": "Zoom and pan the level while the game is paused.",
+    "settings": {
+        "zoom-step": {
+            "type": "float",
+            "name": "Zoom Speed",
+            "description": "How much one scroll notch zooms. 1.15 means 15% per notch. Higher is faster.",
+            "default": 1.15,
+            "min": 1.05,
+            "max": 2.0
+        },
+        "invert-scroll": {
+            "type": "bool",
+            "name": "Invert Scroll",
+            "description": "Turn this on if scrolling up zooms out instead of in.",
+            "default": false
+        },
+        "reset-zoom": {
+            "type": "keybind",
+            "name": "Reset Zoom",
+            "description": "Puts the view back to normal while paused.",
+            "default": "Home",
+            "category": "pause"
+        }
+    }
+}
